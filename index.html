@@ -1,0 +1,126 @@
+BLD Tech Website (index.html)
+Save the code below as a file named index.html, upload it to your GitHub repository, and turn on GitHub Pages.
+The code
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BLD Tech | Contracting, Waterproofing & Renovation in Lebanon</title>
+<meta name="description" content="BLD Tech supplies and applies waterproofing and insulation, renovates old and new buildings, and provides plumbing, electrical, HVAC, solar and more across Lebanon.">
+<style>
+:root{--bg:#0b0d10;--panel:#14181d;--line:#232a32;--text:#e8ebef;--muted:#9aa4af;--accent:#f5a623;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;z-index:10;background:rgba(11,13,16,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{max-width:1100px;margin:0 auto;padding:16px 24px;display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:800;font-size:1.3rem;letter-spacing:.5px}
+.logo span{color:var(--accent)}
+nav a{margin-left:24px;color:var(--muted);font-size:.95rem}
+nav a:hover{color:var(--accent)}
+.hero{min-height:80vh;display:flex;align-items:center;padding:80px 24px;background:radial-gradient(circle at 75% 20%,#1d2530 0,var(--bg) 60%)}
+.hero-inner{max-width:1100px;margin:0 auto;width:100%}
+.tag{color:var(--accent);text-transform:uppercase;letter-spacing:3px;font-size:.8rem;font-weight:600}
+h1{font-size:clamp(2.2rem,6vw,4.2rem);line-height:1.1;margin:16px 0 20px;max-width:760px}
+.hero p{color:var(--muted);max-width:560px;font-size:1.1rem}
+.btn{display:inline-block;margin-top:32px;padding:14px 32px;background:var(--accent);color:#111;font-weight:700;border-radius:4px;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+section{padding:80px 24px}
+.wrap{max-width:1100px;margin:0 auto}
+h2{font-size:2rem;margin-bottom:12px}
+.sub{color:var(--muted);margin-bottom:40px;max-width:600px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:28px;transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--accent);transform:translateY(-4px)}
+.card h3{font-size:1.1rem;margin-bottom:8px;color:var(--accent)}
+.card p{color:var(--muted);font-size:.95rem}
+.alt{background:#0f1216;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.contact{text-align:center}
+.contact .big{display:block;font-size:clamp(1.4rem,4vw,2.2rem);font-weight:700;margin:12px 0}
+.contact .big:hover{color:var(--accent)}
+.offices{display:flex;flex-wrap:wrap;justify-content:center;gap:40px;margin-top:40px;color:var(--muted)}
+.offices strong{display:block;color:var(--text);margin-bottom:4px}
+footer{padding:32px 24px;text-align:center;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+.social a{margin:0 10px;color:var(--muted)}
+.social a:hover{color:var(--accent)}
+@media(max-width:640px){nav a{margin-left:14px;font-size:.85rem}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="nav">
+<a href="#top" class="logo">BLD<span> Tech</span></a>
+<nav>
+<a href="#services">Services</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+</div>
+</header>
+
+<div class="hero" id="top">
+<div class="hero-inner">
+<div class="tag">Contracting &middot; Waterproofing &middot; Renovation</div>
+<h1>Love where you live.</h1>
+<p>We supply and apply waterproofing and insulation, and renovate old and new buildings. One team for the whole job, from design to finishing.</p>
+<a href="#contact" class="btn">Get in touch</a>
+</div>
+</div>
+
+<section id="services">
+<div class="wrap">
+<h2>What we do</h2>
+<p class="sub">A full range of building and technical services under one roof.</p>
+<div class="grid">
+<div class="card"><h3>Waterproofing</h3><p>Supply and application of quality waterproofing materials for roofs, basements, and pools.</p></div>
+<div class="card"><h3>Insulation</h3><p>Thermal and moisture insulation that cuts energy costs and protects your building.</p></div>
+<div class="card"><h3>Renovation</h3><p>Full renovation of old and new buildings, handled from start to finish.</p></div>
+<div class="card"><h3>Plumbing</h3><p>Installation, repair, and maintenance of plumbing systems.</p></div>
+<div class="card"><h3>Electrical</h3><p>Safe, reliable electrical installation and maintenance.</p></div>
+<div class="card"><h3>HVAC & Heating</h3><p>Heating systems, air conditioning, and ventilation.</p></div>
+<div class="card"><h3>Solar Systems</h3><p>Solar power installation to lower your energy bills.</p></div>
+<div class="card"><h3>Aluminium & Wood Works</h3><p>Custom aluminium and carpentry work, made to fit.</p></div>
+<div class="card"><h3>Design & Maintenance</h3><p>Design support and ongoing maintenance to keep everything running.</p></div>
+</div>
+</div>
+</section>
+
+<section id="projects" class="alt">
+<div class="wrap">
+<h2>Projects</h2>
+<p class="sub">A look at the kind of work we deliver.</p>
+<div class="grid">
+<div class="card"><h3>Precast</h3><p>Precast concrete elements for fast, durable construction.</p></div>
+<div class="card"><h3>Swimming Pools</h3><p>Construction and waterproofing of swimming pools.</p></div>
+</div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<div class="wrap">
+<h2>Let's talk about your project</h2>
+<p class="sub" style="margin:0 auto 24px">Call or write to us, we'll get back to you quickly.</p>
+<a class="big" href="tel:+9613524144">+961 3 524 144</a>
+<a class="big" href="mailto:samerosta@bldtech.biz">samerosta@bldtech.biz</a>
+<div class="offices">
+<div><strong>Tripoli</strong>1st Floor, Al Mahattah Road,<br>North Aluminum Factory, Al Mina</div>
+<div><strong>Beirut</strong>Ground Floor, Osta Building,<br>Ras Al Nabaa</div>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="social">
+<a href="https://www.instagram.com/bldtech.lb/">Instagram</a>
+<a href="https://www.facebook.com/bldtech/">Facebook</a>
+<a href="https://www.linkedin.com/company/bldtechlb/">LinkedIn</a>
+<a href="https://www.youtube.com/channel/UCdxdfGg0lrjorcZU-uitFnA">YouTube</a>
+</div>
+<p style="margin-top:12px">&copy; BLD Tech. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
