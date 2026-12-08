@@ -1,10 +1,14 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang='en'>
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>BLD Tech | Contracting, Waterproofing & Renovation in Lebanon</title>
-<meta name="description" content="BLD Tech supplies and applies waterproofing and insulation, renovates old and new buildings, and provides plumbing, electrical, HVAC, solar and more across Lebanon.">
+<meta charset='UTF-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1.0'>
+<title>BLD Tech | Contracting, Waterproofing &amp; Renovation in Lebanon</title>
+<meta name='description' content='BLD Tech supplies and applies waterproofing and insulation, renovates old and new buildings, and provides plumbing, electrical, HVAC, solar and more across Lebanon.'>
+<meta property='og:title' content='BLD Tech | Love where you live'>
+<meta property='og:description' content='Waterproofing, insulation, renovation, plumbing, electrical, HVAC and solar in Lebanon.'>
+<meta property='og:image' content='https://bldtech.biz/hero.jpg'>
+<meta property='og:url' content='https://bldtech.biz/'>
 <style>
 :root{--bg:#0a0e14;--panel:#121923;--line:#1f2a38;--text:#e6eaf0;--muted:#9fb0c3;--blue:#3b82d6;--silver:#dfe3e8;}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -18,24 +22,42 @@ header{position:sticky;top:0;z-index:10;background:rgba(10,14,20,.92);backdrop-f
 .logo .t{color:var(--silver)}
 nav a{margin-left:24px;color:var(--muted);font-size:.95rem}
 nav a:hover{color:var(--blue)}
-.hero{min-height:80vh;display:flex;align-items:center;padding:80px 24px;background:radial-gradient(circle at 75% 20%,#16324f 0,var(--bg) 60%)}
+.hero{min-height:85vh;display:flex;align-items:center;padding:80px 24px;background-color:var(--bg);background-image:linear-gradient(90deg,rgba(10,14,20,.93) 0%,rgba(10,14,20,.72) 55%,rgba(10,14,20,.4) 100%),url('hero.jpg');background-size:cover;background-position:center}
 .hero-inner{max-width:1100px;margin:0 auto;width:100%}
 .tag{color:var(--blue);text-transform:uppercase;letter-spacing:3px;font-size:.8rem;font-weight:600}
 h1{font-size:clamp(2.2rem,6vw,4.2rem);line-height:1.1;margin:16px 0 20px;max-width:760px;font-style:italic;font-weight:900}
 h1 span{color:var(--blue)}
-.hero p{color:var(--muted);max-width:560px;font-size:1.1rem}
+.hero p{color:var(--silver);max-width:560px;font-size:1.1rem}
 .btn{display:inline-block;margin-top:32px;padding:14px 32px;background:var(--blue);color:#fff;font-weight:700;border-radius:4px;transition:transform .2s,background .2s}
 .btn:hover{transform:translateY(-2px);background:#4a94ec}
 section{padding:80px 24px}
 .wrap{max-width:1100px;margin:0 auto}
 h2{font-size:2rem;margin-bottom:12px;font-style:italic}
-.sub{color:var(--muted);margin-bottom:40px;max-width:600px}
+.sub{color:var(--muted);margin-bottom:32px;max-width:600px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:28px;transition:border-color .2s,transform .2s}
 .card:hover{border-color:var(--blue);transform:translateY(-4px)}
 .card h3{font-size:1.1rem;margin-bottom:8px;color:var(--blue)}
 .card p{color:var(--muted);font-size:.95rem}
 .alt{background:#0d131b;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px}
+.filters button{background:var(--panel);color:var(--muted);border:1px solid var(--line);padding:9px 18px;border-radius:999px;font:inherit;font-size:.9rem;cursor:pointer}
+.filters button.on{background:var(--blue);border-color:var(--blue);color:#fff}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.item{position:relative;display:block;width:100%;aspect-ratio:4/3;overflow:hidden;border-radius:8px;border:1px solid var(--line);background:var(--panel);padding:0;cursor:zoom-in;color:#fff;font:inherit}
+.item img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+.item:hover img{transform:scale(1.05)}
+.item span{position:absolute;left:0;right:0;bottom:0;padding:24px 12px 10px;background:linear-gradient(transparent,rgba(0,0,0,.78));font-size:.85rem;text-align:left}
+.item[hidden],.item.gone{display:none}
+.lb{position:fixed;inset:0;background:rgba(5,8,12,.95);display:none;align-items:center;justify-content:center;flex-direction:column;z-index:50;padding:16px}
+.lb.open{display:flex}
+.lb img{max-width:100%;max-height:80vh;border-radius:6px}
+.lb p{color:var(--muted);margin-top:12px;text-align:center}
+.lb .x{position:absolute;top:10px;right:16px;background:none;border:0;color:#fff;font-size:2.2rem;cursor:pointer;line-height:1}
+.sbtns{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.sbtn{display:block;padding:20px;border:1px solid var(--line);background:var(--panel);border-radius:8px;text-align:center;font-weight:700;font-size:1.1rem;transition:border-color .2s,transform .2s}
+.sbtn small{display:block;font-weight:400;font-size:.85rem;color:var(--muted);margin-top:4px}
+.sbtn:hover{border-color:var(--blue);transform:translateY(-3px)}
 .contact{text-align:center}
 .contact .big{display:block;font-size:clamp(1.4rem,4vw,2.2rem);font-weight:700;margin:12px 0;color:var(--silver)}
 .contact .big:hover{color:var(--blue)}
@@ -44,67 +66,97 @@ h2{font-size:2rem;margin-bottom:12px;font-style:italic}
 footer{padding:32px 24px;text-align:center;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
 .social a{margin:0 10px;color:var(--muted)}
 .social a:hover{color:var(--blue)}
-@media(max-width:640px){nav a{margin-left:14px;font-size:.85rem}}
+@media(max-width:640px){nav a{margin-left:14px;font-size:.85rem}.hero{background-position:62% center}.gallery{grid-template-columns:repeat(2,1fr);gap:10px}}
 </style>
 </head>
 <body>
 
 <header>
-<div class="nav">
-<a href="#top" class="logo"><span class="b">BLD</span><span class="t">TECH</span></a>
+<div class='nav'>
+<a href='#top' class='logo'><span class='b'>BLD</span><span class='t'>TECH</span></a>
 <nav>
-<a href="#services">Services</a>
-<a href="#projects">Projects</a>
-<a href="#contact">Contact</a>
+<a href='#services'>Services</a>
+<a href='#projects'>Projects</a>
+<a href='#contact'>Contact</a>
 </nav>
 </div>
 </header>
 
-<div class="hero" id="top">
-<div class="hero-inner">
-<div class="tag">Contracting &middot; Waterproofing &middot; Renovation</div>
+<div class='hero' id='top'>
+<div class='hero-inner'>
+<div class='tag'>Contracting &middot; Waterproofing &middot; Renovation</div>
 <h1>Love where <span>you live.</span></h1>
 <p>We supply and apply waterproofing and insulation, and renovate old and new buildings. One team for the whole job, from design to finishing.</p>
-<a href="#contact" class="btn">Get in touch</a>
+<a href='#contact' class='btn'>Get in touch</a>
 </div>
 </div>
 
-<section id="services">
-<div class="wrap">
+<section id='services'>
+<div class='wrap'>
 <h2>What we do</h2>
-<p class="sub">A full range of building and technical services under one roof.</p>
-<div class="grid">
-<div class="card"><h3>Waterproofing</h3><p>Supply and application of quality waterproofing materials for roofs, basements, and pools.</p></div>
-<div class="card"><h3>Insulation</h3><p>Thermal and moisture insulation that cuts energy costs and protects your building.</p></div>
-<div class="card"><h3>Renovation</h3><p>Full renovation of old and new buildings, handled from start to finish.</p></div>
-<div class="card"><h3>Plumbing</h3><p>Installation, repair, and maintenance of plumbing systems.</p></div>
-<div class="card"><h3>Electrical</h3><p>Safe, reliable electrical installation and maintenance.</p></div>
-<div class="card"><h3>HVAC & Heating</h3><p>Heating systems, air conditioning, and ventilation.</p></div>
-<div class="card"><h3>Solar Systems</h3><p>Solar power installation to lower your energy bills.</p></div>
-<div class="card"><h3>Aluminium & Wood Works</h3><p>Custom aluminium and carpentry work, made to fit.</p></div>
-<div class="card"><h3>Design & Maintenance</h3><p>Design support and ongoing maintenance to keep everything running.</p></div>
+<p class='sub'>A full range of building and technical services under one roof.</p>
+<div class='grid'>
+<div class='card'><h3>Waterproofing</h3><p>Supply and application of quality waterproofing materials for roofs, basements, and pools.</p></div>
+<div class='card'><h3>Insulation</h3><p>Thermal and moisture insulation that cuts energy costs and protects your building.</p></div>
+<div class='card'><h3>Renovation</h3><p>Full renovation of old and new buildings, handled from start to finish.</p></div>
+<div class='card'><h3>Plumbing</h3><p>Installation, repair, and maintenance of plumbing systems.</p></div>
+<div class='card'><h3>Electrical</h3><p>Safe, reliable electrical installation and maintenance.</p></div>
+<div class='card'><h3>HVAC &amp; Heating</h3><p>Heating systems, air conditioning, and ventilation.</p></div>
+<div class='card'><h3>Solar Systems</h3><p>Solar power installation to lower your energy bills.</p></div>
+<div class='card'><h3>Aluminium &amp; Wood Works</h3><p>Custom aluminium and carpentry work, made to fit.</p></div>
+<div class='card'><h3>Design &amp; Maintenance</h3><p>Design support and ongoing maintenance to keep everything running.</p></div>
 </div>
 </div>
 </section>
 
-<section id="projects" class="alt">
-<div class="wrap">
-<h2>Projects</h2>
-<p class="sub">A look at the kind of work we deliver.</p>
-<div class="grid">
-<div class="card"><h3>Precast</h3><p>Precast concrete elements for fast, durable construction.</p></div>
-<div class="card"><h3>Swimming Pools</h3><p>Construction and waterproofing of swimming pools.</p></div>
+<section id='projects' class='alt'>
+<div class='wrap'>
+<h2>Our work</h2>
+<p class='sub'>A selection from our projects. Tap a photo to enlarge it.</p>
+<div class='filters'>
+<button type='button' class='on' data-f='all'>All</button>
+<button type='button' data-f='reno'>Renovation</button>
+<button type='button' data-f='water'>Waterproofing</button>
+<button type='button' data-f='paint'>Painting</button>
+<button type='button' data-f='tiles'>Tiling</button>
+</div>
+<div class='gallery'>
+<button type='button' class='item' data-c='reno'><img src='hero.jpg' alt='Stone wall and window restoration' loading='lazy'><span>Stone wall and window restoration</span></button>
+<button type='button' class='item' data-c='reno'><img src='reno-bathroom.jpg' alt='Bathroom renovation' loading='lazy'><span>Bathroom renovation</span></button>
+<button type='button' class='item' data-c='reno'><img src='reno-heritage1.jpg' alt='Heritage house restoration' loading='lazy'><span>Heritage house restoration</span></button>
+<button type='button' class='item' data-c='reno'><img src='reno-heritage2.jpg' alt='Heritage house, work in progress' loading='lazy'><span>Heritage house, work in progress</span></button>
+<button type='button' class='item' data-c='water'><img src='waterproof-pool1.jpg' alt='Swimming pool waterproofing' loading='lazy'><span>Swimming pool waterproofing</span></button>
+<button type='button' class='item' data-c='water'><img src='waterproof-pool2.jpg' alt='Swimming pool waterproofing' loading='lazy'><span>Swimming pool waterproofing</span></button>
+<button type='button' class='item' data-c='water'><img src='waterproof-roof.jpg' alt='Roof waterproofing' loading='lazy'><span>Roof waterproofing</span></button>
+<button type='button' class='item' data-c='water'><img src='waterproof-terrace.jpg' alt='Terrace slab works' loading='lazy'><span>Terrace slab works</span></button>
+<button type='button' class='item' data-c='paint'><img src='paint-facade.jpg' alt='Facade painting' loading='lazy'><span>Facade painting</span></button>
+<button type='button' class='item' data-c='paint'><img src='paint-monument.jpg' alt='Monument repainting' loading='lazy'><span>Monument repainting</span></button>
+<button type='button' class='item' data-c='tiles'><img src='tiles-laying.jpg' alt='Tile laying and grouting' loading='lazy'><span>Tile laying and grouting</span></button>
+<button type='button' class='item' data-c='tiles'><img src='tiles-finished.jpg' alt='Finished terracotta tiles' loading='lazy'><span>Finished terracotta tiles</span></button>
 </div>
 </div>
 </section>
 
-<section id="contact" class="contact">
-<div class="wrap">
-<h2>Let's talk about your project</h2>
-<p class="sub" style="margin:0 auto 24px">Call or write to us, we'll get back to you quickly.</p>
-<a class="big" href="tel:+9613524144">+961 3 524 144</a>
-<a class="big" href="mailto:samerosta@bldtech.biz">samerosta@bldtech.biz</a>
-<div class="offices">
+<section id='follow'>
+<div class='wrap'>
+<h2>See more of our work</h2>
+<p class='sub'>Follow us for new projects, videos and photos.</p>
+<div class='sbtns'>
+<a class='sbtn' href='https://www.instagram.com/bldtech.lb/'>Instagram<small>Latest projects</small></a>
+<a class='sbtn' href='https://www.tiktok.com/@bldtech'>TikTok<small>Short videos</small></a>
+<a class='sbtn' href='https://www.youtube.com/channel/UCdxdfGg0lrjorcZU-uitFnA'>YouTube<small>Videos</small></a>
+<a class='sbtn' href='https://www.facebook.com/bldtech/'>Facebook<small>Our full photo archive</small></a>
+</div>
+</div>
+</section>
+
+<section id='contact' class='contact alt'>
+<div class='wrap'>
+<h2>Let&rsquo;s talk about your project</h2>
+<p class='sub' style='margin:0 auto 24px'>Call or write to us, we&rsquo;ll get back to you quickly.</p>
+<a class='big' href='tel:+9613524144'>+961 3 524 144</a>
+<a class='big' href='mailto:samerosta@bldtech.biz'>samerosta@bldtech.biz</a>
+<div class='offices'>
 <div><strong>Tripoli</strong>1st Floor, Al Mahattah Road,<br>North Aluminum Factory, Al Mina</div>
 <div><strong>Beirut</strong>Ground Floor, Osta Building,<br>Ras Al Nabaa</div>
 </div>
@@ -112,14 +164,52 @@ footer{padding:32px 24px;text-align:center;color:var(--muted);font-size:.85rem;b
 </section>
 
 <footer>
-<div class="social">
-<a href="https://www.instagram.com/bldtech.lb/">Instagram</a>
-<a href="https://www.facebook.com/bldtech/">Facebook</a>
-<a href="https://www.linkedin.com/company/bldtechlb/">LinkedIn</a>
-<a href="https://www.youtube.com/channel/UCdxdfGg0lrjorcZU-uitFnA">YouTube</a>
+<div class='social'>
+<a href='https://www.instagram.com/bldtech.lb/'>Instagram</a>
+<a href='https://www.tiktok.com/@bldtech'>TikTok</a>
+<a href='https://www.youtube.com/channel/UCdxdfGg0lrjorcZU-uitFnA'>YouTube</a>
+<a href='https://www.facebook.com/bldtech/'>Facebook</a>
+<a href='https://www.linkedin.com/company/bldtechlb/'>LinkedIn</a>
 </div>
-<p style="margin-top:12px">&copy; BLD Tech. All rights reserved.</p>
+<p style='margin-top:12px'>&copy; BLD Tech. All rights reserved.</p>
 </footer>
+
+<div class='lb' id='lb'>
+<button type='button' class='x' aria-label='Close'>&times;</button>
+<img alt=''>
+<p></p>
+</div>
+
+<script>
+(function(){
+var items=[].slice.call(document.querySelectorAll('.item'));
+var tabs=[].slice.call(document.querySelectorAll('.filters button'));
+tabs.forEach(function(t){t.addEventListener('click',function(){
+tabs.forEach(function(x){x.classList.remove('on')});
+t.classList.add('on');
+var f=t.getAttribute('data-f');
+items.forEach(function(i){i.hidden=!(f==='all'||i.getAttribute('data-c')===f)});
+})});
+items.forEach(function(i){
+var im=i.querySelector('img');
+function gone(){i.classList.add('gone')}
+im.addEventListener('error',gone);
+if(im.complete&&im.naturalWidth===0&&im.getAttribute('loading')!=='lazy'){gone()}
+});
+var lb=document.getElementById('lb');
+var lbi=lb.querySelector('img');
+var lbc=lb.querySelector('p');
+function closeLb(){lb.classList.remove('open');lbi.removeAttribute('src')}
+items.forEach(function(i){i.addEventListener('click',function(){
+var im=i.querySelector('img');
+lbi.src=im.src;lbi.alt=im.alt;
+lbc.textContent=i.querySelector('span').textContent;
+lb.classList.add('open');
+})});
+lb.addEventListener('click',closeLb);
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeLb()}});
+})();
+</script>
 
 </body>
 </html>
